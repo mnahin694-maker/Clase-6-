@@ -43,7 +43,6 @@ void mostrar(){
     cout << "Raza: "<< Nombre<<endl;
 }
 };
-```
 
 int main() {
     Perro p{"Alma", "Salchicha"};
@@ -51,3 +50,4 @@ int main() {
     p.ladrar(); // propio
     p.mostrar();
 }
+```
