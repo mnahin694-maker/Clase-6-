@@ -51,3 +51,52 @@ int main() {
     p.mostrar();
 }
 ```
+### Problema 2
+``` cpp
+#include <iostream>
+using namespace std;
+
+// Clase base
+class Empleado {
+private:
+string Nombre;
+public:
+
+Empleado (string n){
+    Nombre = n;
+}
+string getNombre(){
+    return Nombre;
+}
+    void trabajar() {
+        cout << "El empleado trabaja aqui" << endl;
+    }
+};
+
+// Clase derivada
+class Programador : public Empleado {
+private:
+string Lenguaje;
+public:
+
+Programador (string n, string l): Empleado(n){
+    Lenguaje = l;
+}
+    void programar() {
+        cout << "El programador escribe codigo" << endl;
+    }
+    void mostrar(){
+        cout << "Nombre del empleado: "<<getNombre()<<endl;
+        cout << "Lenguaje utilizado: "<< Lenguaje << endl;
+    }
+};
+
+int main() {
+    Programador p{"Ana", "C++"};
+    p.trabajar();
+    p.programar();
+    p.mostrar();
+    return 0;
+}
+```
+
